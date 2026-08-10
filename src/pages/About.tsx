@@ -5,7 +5,7 @@ import { useRef } from 'react';
 import { ArrowRight, Target, Cpu, Heart, Shield, Eye, Users } from 'lucide-react';
 import './About.css';
 
-const fadeUp = {
+const fadeUp: any = {
   hidden: { opacity: 0, y: 40 },
   visible: (i = 0) => ({
     opacity: 1, y: 0,

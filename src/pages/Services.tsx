@@ -5,7 +5,7 @@ import { useRef } from 'react';
 import { Home, Truck, Building2, MapPin, Route, Package, Check, ArrowRight } from 'lucide-react';
 import './Services.css';
 
-const fadeUp = {
+const fadeUp: any = {
   hidden: { opacity: 0, y: 40 },
   visible: (i = 0) => ({
     opacity: 1, y: 0,
